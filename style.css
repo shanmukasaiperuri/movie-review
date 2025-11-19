@@ -1,0 +1,39 @@
+body{
+    background-color: black;
+    color: white;
+}
+.header{
+    position: relative;
+}
+.navbar{
+    text-decoration: none;
+    background-color: aqua;
+    width: 500px;
+    padding: 20px;
+}
+.text-1{
+    text-align: left;
+}
+.text-2{
+    text-align: left;
+}
+.text-3{
+    text-align: left;
+}
+.thead{
+    background-color: yellow;
+    color: blue;
+    font-size:xx-large;
+}
+.Guess{
+    padding-bottom: 50px;
+}
+.form-2{
+    border: 2px solid red;
+    font-size: large;
+    width: 700px;
+    padding: 10px;
+}
+.footer{
+    position: relative;
+}  
